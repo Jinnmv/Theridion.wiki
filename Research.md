@@ -5,3 +5,5 @@
 ### Extended logging:
 * [glog](https://github.com/golang/glog), https://code.google.com/p/google-glog/
 * https://github.com/op/go-logging
+
+* [Article](http://www.goinggo.net/2013/11/using-log-package-in-go.html)
