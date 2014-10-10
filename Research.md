@@ -4,3 +4,4 @@
 
 ### Extended logging:
 * [glog](https://github.com/golang/glog), https://code.google.com/p/google-glog/
+* https://github.com/op/go-logging
