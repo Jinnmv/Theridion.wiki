@@ -1,3 +1,6 @@
-Golang ORMs for PostgreSQL:
+### Golang ORMs for PostgreSQL:
 * [Hood](https://github.com/eaigner/hood);
 * [Gorp](https://github.com/coopernurse/gorp);
+
+### Extended logging:
+* [glog](https://github.com/golang/glog), https://code.google.com/p/google-glog/
