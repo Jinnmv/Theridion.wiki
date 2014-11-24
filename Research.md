@@ -1,6 +1,6 @@
 ### Golang ORMs for PostgreSQL:
-* [Hood](https://github.com/eaigner/hood);
 * [Gorp](https://github.com/coopernurse/gorp);
+  * http://sammctaggart.com/go-martini-and-postgres-tutorial-part-1/
 
 ### Extended logging:
 * [glog](https://github.com/golang/glog), https://code.google.com/p/google-glog/
