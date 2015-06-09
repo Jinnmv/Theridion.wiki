@@ -1,3 +1,4 @@
+## Server
 ### Golang ORMs for PostgreSQL:
 * [Gorp](https://github.com/coopernurse/gorp);
   * http://sammctaggart.com/go-martini-and-postgres-tutorial-part-1/
@@ -10,3 +11,14 @@
 * 
 
 * [Article](http://www.goinggo.net/2013/11/using-log-package-in-go.html)
+
+## Client
+an SPA with backbone MVC
+https://developers.google.com/web/tools/starter-kit/
+https://developers.google.com/web/fundamentals/
+
+### Features
+Endless scroll
+Select by category
+Filters
+Search, Search + filters
