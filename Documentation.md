@@ -27,3 +27,6 @@
 * Extended logging (separate per threads) .. need to think (`-l`)
 * Silent (`-s` / `--silent`) no output logging
 
+*DB*
+* Truncate prices (supported by command line only)
+* Drop everything (supported by command line only)
