@@ -14,7 +14,9 @@
 
 ## Client
 an SPA with backbone MVC
+
 https://developers.google.com/web/tools/starter-kit/
+
 https://developers.google.com/web/fundamentals/
 
 ### Features
