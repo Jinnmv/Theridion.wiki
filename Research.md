@@ -19,6 +19,8 @@ https://developers.google.com/web/tools/starter-kit/
 
 https://developers.google.com/web/fundamentals/
 
+UI example http://codyhouse.co/gem/responsive-sidebar-navigation
+
 ### Features
 Endless scroll
 Select by category
