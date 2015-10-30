@@ -26,3 +26,7 @@ Endless scroll
 Select by category
 Filters
 Search, Search + filters
+
+### PostgreSQL
+#### Filters
+http://habrahabr.ru/post/269823/
