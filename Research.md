@@ -38,3 +38,4 @@ Search, Search + filters
 #### Full Text Search
 * http://www.slideshare.net/billkarwin/full-text-search-in-postgresql
 * https://blog.lateral.io/2015/05/full-text-search-in-milliseconds-with-postgresql/
+* http://www.nomadblue.com/blog/django/from-like-to-full-text-search-part-I/
