@@ -33,4 +33,8 @@ Search, Search + filters
 
 ### PostgreSQL
 #### Filters
-http://habrahabr.ru/post/269823/
+* http://habrahabr.ru/post/269823/
+
+#### Full Text Search
+* http://www.slideshare.net/billkarwin/full-text-search-in-postgresql
+* https://blog.lateral.io/2015/05/full-text-search-in-milliseconds-with-postgresql/
