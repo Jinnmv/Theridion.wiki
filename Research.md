@@ -11,6 +11,10 @@
 * 
 
 * [Article](http://www.goinggo.net/2013/11/using-log-package-in-go.html)
+* Log format:
+  * http://www.loggly.com/ultimate-guide/linux-logging-basics/
+  * https://en.wikipedia.org/wiki/Common_Log_Format
+  * https://idea.popcount.org/2013-12-31-logging-best-practises/
 
 ## Client
 an SPA with backbone MVC
