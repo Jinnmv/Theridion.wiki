@@ -35,7 +35,9 @@
 ### Console Log
 
 format:
-<164>timestamp appname procid(-) msgid(-) message object size
+```
+<%fac%.%sev%>%proto_ver% %timestamp% %appname% %procid(-)% %msgid(-)% message object size
+```
 facility/severity
 facility: 16-23 for local use
 severity:
@@ -49,12 +51,12 @@ severity:
   * 7 Debug: debug-level messages
 * Appname - application name (Theridion.Crawler / Theridion.WebServer / Theridion.Mapper)
 * procid - application module
-* msgid - message type - TBD
+* msgid - message type - TBD - define message categories
 structured data (DEBUG only) `[exampleSDID@32473 iut="3" eventSource="Application" eventID="1011"] [examplePriority@32473 class="high"]`
 
 example
 ```log
-2015-10-11T22:14:15.003Z Theridion.Crawler Worker#1 - 
+<164>1 2015-10-11T22:14:15.003Z Theridion.Crawler Worker#1 - 
 ```
 
 ### File Log
