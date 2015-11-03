@@ -30,3 +30,47 @@
 *DB*
 * Truncate prices (supported by command line only)
 * Drop everything (supported by command line only)
+
+## Logging
+### Console Log
+
+format:
+<164>timestamp appname procid(-) msgid(-) message object size
+facility/severity
+facility: 16-23 for local use
+severity:
+  * 0 Emergency: system is unusable
+  * 1 Alert: action must be taken immediately
+  * 2 Critical: critical conditions
+  * 3 Error: error conditions
+  * 4 Warning: warning conditions
+  * 5 Notice: normal but significant condition
+  * 6 Informational: informational messages
+  * 7 Debug: debug-level messages
+* Appname - application name (Theridion.Crawler / Theridion.WebServer / Theridion.Mapper)
+* procid - application module
+* msgid - message type - TBD
+structured data (DEBUG only) `[exampleSDID@32473 iut="3" eventSource="Application" eventID="1011"] [examplePriority@32473 class="high"]`
+
+example
+```log
+2015-10-11T22:14:15.003Z Theridion.Crawler Worker#1 - 
+```
+
+### File Log
+
+
+### Log levels
+| ID | SYSLOG LEVEL | DESCRIPTION | EXAMPLE |
+|----|--------------|-------------|---------|
+| DEBUG | 7 | Information useful to developers for debugging the application| |
+| INFO | 6 | Normal operational messages that require no action | An application has started, paused or ended successfully |
+| NOTICE | 5 | Events that are unusual, but not error conditions| |
+| WARNING | 4 | May indicate that an error will occur if action is not taken | A non-root file system has only 2GB remaining |
+| ERROR | 3 | Error conditions | An application has exceeded its file storage limit and attempts to write are failing |
+| CRITICAL | 2 | Critical conditions | A failure in the system's primary application |
+| ALERT | 1 | Should be corrected immediately (Not used) | Loss of the primary ISP connection |
+| EMERGENCY | 0 | System is unusable | This level should not be used by applications |
+
+* https://en.wikipedia.org/wiki/Syslog
+* https://tools.ietf.org/html/rfc5424
