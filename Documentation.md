@@ -36,19 +36,48 @@
 
 format:
 ```
-<%fac%.%sev%>%proto_ver% %timestamp% %appname% %procid(-)% %msgid(-)% message object size
+<%fac%.%sev%>%proto_ver% %timestamp% %hostname% %appname% %procid(-)% %msgid(-)% %structured_data% message object size
 ```
-facility/severity
-facility: 16-23 for local use
-severity:
-  * 0 Emergency: system is unusable
-  * 1 Alert: action must be taken immediately
-  * 2 Critical: critical conditions
-  * 3 Error: error conditions
-  * 4 Warning: warning conditions
-  * 5 Notice: normal but significant condition
-  * 6 Informational: informational messages
-  * 7 Debug: debug-level messages
+#### facility
+facility: `16`-`23` for local use
+
+#### severity
+  * `0` **Emergency**: system is unusable (not used)
+  * `1` **Alert**: action must be taken immediately (not used)
+  * `2` **Critical**: critical conditions
+  * `3` **Error**: error conditions
+  * `4` **Warning**: warning conditions
+  * `5` **Notice**: normal but significant condition
+  * `6` **Informational**: informational messages
+  * `7` **Debug**: debug-level messages
+
+#### protocol version
+Syslog standard version. `1` - for now.
+
+#### timestamp
+e.g.: `2015-10-11T22:14:15.003Z`
+
+#### hostname
+From the RFC 5424:
+
+1. FQDN
+2. Static IP address
+3. hostname
+4. Dynamic IP address
+5. the NILVALUE (`-`)
+
+#### application name
+just an application name (e.g.: Theridion.Crawler, Theridion.Web)
+
+#### process id
+Application module name
+
+#### Message ID
+Message type (e.g. `TCPIN`, `TSPOUT`)
+
+#### Structured data
+
+
 * Appname - application name (Theridion.Crawler / Theridion.WebServer / Theridion.Mapper)
 * procid - application module
 * msgid - message type - TBD - define message categories
